@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مسجل المكالمات</string>
+    <string name="accessibility_service_label">مساعد تسجيل المكالمات</string>
+    <string name="accessibility_service_description">يُستخدم فقط لتحسين التقاط صوت المكالمات على إصدارات أندرويد الحديثة، ولا يقرأ محتوى الشاشة أو يجمع أي بيانات شخصية.</string>
+    <string name="notification_channel_name">تسجيل المكالمات</string>
+    <string name="notification_channel_desc">إشعار مستمر يظهر أثناء تسجيل المكالمة</string>
+</resources>

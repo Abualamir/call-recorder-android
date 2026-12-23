@@ -1,0 +1,19 @@
+# Gradle & Android Studio build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Built APK / AAB binaries (distributed via GitHub Releases)
+*.apk
+*.aab
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*~

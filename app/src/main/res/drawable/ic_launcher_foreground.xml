@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean microphone + recording ring glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C49.58,30 46,33.58 46,38 L46,54 C46,58.42 49.58,62 54,62 C58.42,62 62,58.42 62,54 L62,38 C62,33.58 58.42,30 54,30 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,53 C38,61.84 45.16,69 54,69 C62.84,69 70,61.84 70,53"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,69 L54,77 M45,77 L63,77"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M73,31 A6,6 0 1,0 73,43 A6,6 0 1,0 73,31 Z" />
+</vector>
