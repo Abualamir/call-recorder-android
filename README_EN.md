@@ -4,7 +4,7 @@
 
 An open-source Android call recording application built with **Kotlin, Jetpack Compose, and Material 3**. It records outgoing and incoming phone calls **automatically and silently without playing any voice announcement or beep to the other caller**, and automatically saves the **caller/recipient name, phone number, call direction, and exact call date & time** in both the app UI and the `.m4a` filename.
 
-[![Download APK v1.1.0](https://img.shields.io/badge/Download_APK-CallRecorder--v1.1.0.apk-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Abualamir/call-recorder-android/releases/latest)
+[![Download APK v1.1.0](https://img.shields.io/badge/Download_APK-CallRecorder--v1.1.0.apk-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Abualamir/call-recorder-android/raw/main/releases/CallRecorder-v1.1.0.apk)
 
 ---
 
@@ -28,7 +28,7 @@ An open-source Android call recording application built with **Kotlin, Jetpack C
 
 ### Step 1: Download & Install the APK
 
-1. Open the [**Releases**](https://github.com/Abualamir/call-recorder-android/releases/latest) page on your Android device and download **`CallRecorder-v1.1.0.apk`**.
+1. Download [**`CallRecorder-v1.1.0.apk`**](https://github.com/Abualamir/call-recorder-android/raw/main/releases/CallRecorder-v1.1.0.apk) directly onto your Android device (or via the [**Releases**](https://github.com/Abualamir/call-recorder-android/releases/latest) page).
 2. Tap the downloaded file. If Android prompts *Install unknown apps*, tap **Settings** and toggle ON **Allow from this source**.
 3. Tap **Install**, then **Open**.
 

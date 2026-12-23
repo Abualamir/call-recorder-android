@@ -6,7 +6,7 @@
 
 تطبيق أندرويد مجاني ومفتوح المصدر (Kotlin + Jetpack Compose + Material 3) لتسجيل المكالمات الصادرة والواردة **بشكل آلي وصامت بالكامل بدون أي تنبيه أو رسالة صوتية لمستقبل المكالمة**، مع حفظ **اسم الشخص** و**رقم الهاتف** و**تاريخ ووقت المكالمة الدقيق** تلقائياً في الواجهة وفي اسم الملف الصوتي.
 
-[![Download APK v1.1.0](https://img.shields.io/badge/تحميل_التطبيق-CallRecorder--v1.1.0.apk-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Abualamir/call-recorder-android/releases/latest)
+[![Download APK v1.1.0](https://img.shields.io/badge/تحميل_التطبيق-CallRecorder--v1.1.0.apk-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Abualamir/call-recorder-android/raw/main/releases/CallRecorder-v1.1.0.apk)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ### الخطوة 1: تحميل وتثبيت ملف التطبيق (APK)
 
-1. افتح صفحة [**الإصدارات (Releases)**](https://github.com/Abualamir/call-recorder-android/releases/latest) من جوالك وحمّل ملف **`CallRecorder-v1.1.0.apk`**.
+1. اضغط على رابط التحميل المباشر لملف [**`CallRecorder-v1.1.0.apk`**](https://github.com/Abualamir/call-recorder-android/raw/main/releases/CallRecorder-v1.1.0.apk) (أو من صفحة [**الإصدارات (Releases)**](https://github.com/Abualamir/call-recorder-android/releases/latest)) لتنزيله مباشرة على جوالك.
 2. افتح الملف بعد التحميل؛ وإذا ظهرت رسالة «تثبيت تطبيقات غير معروفة»، اضغط **الإعدادات** ثم فعّل خيار **«السماح من هذا المصدر»**.
 3. اضغط **«تثبيت» (Install)** ثم **«فتح» (Open)**.
 

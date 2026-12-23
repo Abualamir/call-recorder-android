@@ -9,8 +9,9 @@ captures/
 .cxx/
 .externalNativeBuild/
 
-# Built APK / AAB binaries (distributed via GitHub Releases)
+# Built APK / AAB binaries (keep curated release APK in releases/)
 *.apk
+!releases/*.apk
 *.aab
 
 # OS & temporary files
